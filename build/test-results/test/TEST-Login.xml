@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Login" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-02-13T18:20:02.123Z" hostname="PROFI" time="16.682">
+  <properties/>
+  <testcase name="Login with correct email and wrong password #1" classname="Login" time="5.047"/>
+  <testcase name="Login with correct email and wrong password #2" classname="Login" time="3.844"/>
+  <testcase name="Login with correct email and wrong password #3" classname="Login" time="3.906"/>
+  <testcase name="Login with correct email and wrong password #4" classname="Login" time="3.884"/>
+  <system-out><![CDATA[
+@wrongPassword
+?[1mScenario Outline:?[22m Login with correct email and wrong password ?[90m# src/test/resources/features/login.feature:26?[39m
+  ?[32m✔?[39m ?[32m?[1mGiven ?[22mUser launches Chrome browser?[39m                        ?[90m# com.ilcarro.stepDefinitions.HomePageSteps.launch_Chrome_browser()?[39m
+  ?[32m✔?[39m ?[32m?[1mWhen ?[22mUser opens ilcarro HomePage?[39m                          ?[90m# com.ilcarro.stepDefinitions.HomePageSteps.open_ilcarro_HomePage()?[39m
+  ?[32m✔?[39m ?[32m?[1mAnd ?[22mUser clicks on Login Link?[39m                             ?[90m# com.ilcarro.stepDefinitions.LoginSteps.click_on_login_link()?[39m
+  ?[32m✔?[39m ?[32m?[1mAnd ?[22mUser enters correct email and wrong password?[39m          ?[90m# com.ilcarro.stepDefinitions.LoginSteps.enter_wrong_password(io.cucumber.datatable.DataTable)?[39m
+      | email            | password    |
+      | ilcarro@mail.com | Ilcarro1234 |
+  ?[32m✔?[39m ?[32m?[1mAnd ?[22mUser clicks on Yalla  button?[39m                          ?[90m# com.ilcarro.stepDefinitions.LoginSteps.click_on_Yalla_button()?[39m
+  ?[32m✔?[39m ?[32m?[1mThen ?[22mUser verifies Error message is displayed?[39m             ?[90m# com.ilcarro.stepDefinitions.LoginSteps.verify_Error_login()?[39m
+  ?[32m✔?[39m ?[32m?[1mAnd ?[22mUser close browser?[39m                                    ?[90m# com.ilcarro.stepDefinitions.HomePageSteps.quit_browser()?[39m
+
+@wrongPassword
+?[1mScenario Outline:?[22m Login with correct email and wrong password ?[90m# src/test/resources/features/login.feature:27?[39m
+  ?[32m✔?[39m ?[32m?[1mGiven ?[22mUser launches Chrome browser?[39m                        ?[90m# com.ilcarro.stepDefinitions.HomePageSteps.launch_Chrome_browser()?[39m
+  ?[32m✔?[39m ?[32m?[1mWhen ?[22mUser opens ilcarro HomePage?[39m                          ?[90m# com.ilcarro.stepDefinitions.HomePageSteps.open_ilcarro_HomePage()?[39m
+  ?[32m✔?[39m ?[32m?[1mAnd ?[22mUser clicks on Login Link?[39m                             ?[90m# com.ilcarro.stepDefinitions.LoginSteps.click_on_login_link()?[39m
+  ?[32m✔?[39m ?[32m?[1mAnd ?[22mUser enters correct email and wrong password?[39m          ?[90m# com.ilcarro.stepDefinitions.LoginSteps.enter_wrong_password(io.cucumber.datatable.DataTable)?[39m
+      | email            | password    |
+      | ilcarro@mail.com | ilcarro1234 |
+  ?[32m✔?[39m ?[32m?[1mAnd ?[22mUser clicks on Yalla  button?[39m                          ?[90m# com.ilcarro.stepDefinitions.LoginSteps.click_on_Yalla_button()?[39m
+  ?[32m✔?[39m ?[32m?[1mThen ?[22mUser verifies Error message is displayed?[39m             ?[90m# com.ilcarro.stepDefinitions.LoginSteps.verify_Error_login()?[39m
+  ?[32m✔?[39m ?[32m?[1mAnd ?[22mUser close browser?[39m                                    ?[90m# com.ilcarro.stepDefinitions.HomePageSteps.quit_browser()?[39m
+
+@wrongPassword
+?[1mScenario Outline:?[22m Login with correct email and wrong password ?[90m# src/test/resources/features/login.feature:28?[39m
+  ?[32m✔?[39m ?[32m?[1mGiven ?[22mUser launches Chrome browser?[39m                        ?[90m# com.ilcarro.stepDefinitions.HomePageSteps.launch_Chrome_browser()?[39m
+  ?[32m✔?[39m ?[32m?[1mWhen ?[22mUser opens ilcarro HomePage?[39m                          ?[90m# com.ilcarro.stepDefinitions.HomePageSteps.open_ilcarro_HomePage()?[39m
+  ?[32m✔?[39m ?[32m?[1mAnd ?[22mUser clicks on Login Link?[39m                             ?[90m# com.ilcarro.stepDefinitions.LoginSteps.click_on_login_link()?[39m
+  ?[32m✔?[39m ?[32m?[1mAnd ?[22mUser enters correct email and wrong password?[39m          ?[90m# com.ilcarro.stepDefinitions.LoginSteps.enter_wrong_password(io.cucumber.datatable.DataTable)?[39m
+      | email            | password    |
+      | ilcarro@mail.com | ILCARRO1234 |
+  ?[32m✔?[39m ?[32m?[1mAnd ?[22mUser clicks on Yalla  button?[39m                          ?[90m# com.ilcarro.stepDefinitions.LoginSteps.click_on_Yalla_button()?[39m
+  ?[32m✔?[39m ?[32m?[1mThen ?[22mUser verifies Error message is displayed?[39m             ?[90m# com.ilcarro.stepDefinitions.LoginSteps.verify_Error_login()?[39m
+  ?[32m✔?[39m ?[32m?[1mAnd ?[22mUser close browser?[39m                                    ?[90m# com.ilcarro.stepDefinitions.HomePageSteps.quit_browser()?[39m
+
+@wrongPassword
+?[1mScenario Outline:?[22m Login with correct email and wrong password ?[90m# src/test/resources/features/login.feature:29?[39m
+  ?[32m✔?[39m ?[32m?[1mGiven ?[22mUser launches Chrome browser?[39m                        ?[90m# com.ilcarro.stepDefinitions.HomePageSteps.launch_Chrome_browser()?[39m
+  ?[32m✔?[39m ?[32m?[1mWhen ?[22mUser opens ilcarro HomePage?[39m                          ?[90m# com.ilcarro.stepDefinitions.HomePageSteps.open_ilcarro_HomePage()?[39m
+  ?[32m✔?[39m ?[32m?[1mAnd ?[22mUser clicks on Login Link?[39m                             ?[90m# com.ilcarro.stepDefinitions.LoginSteps.click_on_login_link()?[39m
+  ?[32m✔?[39m ?[32m?[1mAnd ?[22mUser enters correct email and wrong password?[39m          ?[90m# com.ilcarro.stepDefinitions.LoginSteps.enter_wrong_password(io.cucumber.datatable.DataTable)?[39m
+      | email            | password    |
+      | ilcarro@mail.com | Шдсфккщ1234 |
+  ?[32m✔?[39m ?[32m?[1mAnd ?[22mUser clicks on Yalla  button?[39m                          ?[90m# com.ilcarro.stepDefinitions.LoginSteps.click_on_Yalla_button()?[39m
+  ?[32m✔?[39m ?[32m?[1mThen ?[22mUser verifies Error message is displayed?[39m             ?[90m# com.ilcarro.stepDefinitions.LoginSteps.verify_Error_login()?[39m
+  ?[32m✔?[39m ?[32m?[1mAnd ?[22mUser close browser?[39m                                    ?[90m# com.ilcarro.stepDefinitions.HomePageSteps.quit_browser()?[39m
+]]></system-out>
+  <system-err><![CDATA[SLF4J(W): No SLF4J providers were found.
+SLF4J(W): Defaulting to no-operation (NOP) logger implementation
+SLF4J(W): See https://www.slf4j.org/codes.html#noProviders for further details.
+]]></system-err>
+</testsuite>
